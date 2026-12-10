@@ -439,6 +439,21 @@
       .idea-card a { font-weight: 700; }
       .traps .watchouts { margin: 0; }
 
+      /* ---------- transit cost estimate (bottom) ---------- */
+      .transit-cost { margin-top: 18px; }
+      .transit-cost h2 { font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 21px; margin: 0 0 2px; }
+      .transit-cost .tc-sub { color: var(--ink-soft); margin: 0 0 10px; font-size: 14px; line-height: 1.4; }
+      .tc-card { background: var(--surface); border: 2px solid var(--ink-soft); border-radius: 14px; padding: 12px 14px; box-shadow: var(--shadow); }
+      .tc-totals { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 10px; }
+      .tc-total { flex: 1 1 140px; background: var(--surface-2); border-radius: 10px; padding: 8px 12px; }
+      .tc-total .tc-amt { font-family: "Libre Franklin", sans-serif; font-weight: 900; font-size: 26px; line-height: 1.1; display: block; }
+      .tc-total .tc-label { font-size: 12.5px; font-weight: 700; color: var(--ink-soft); display: block; }
+      .tc-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 13.5px; line-height: 1.4; color: var(--ink-soft); }
+      .tc-rows li::before { content: "\2022  "; color: var(--accent); font-weight: 900; }
+      .tc-rows b { color: var(--ink); }
+      .tc-note { margin: 8px 0 0; font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+      .tc-note b { color: var(--ink); }
+
       footer { margin-top: 26px; color: var(--ink-soft); font-size: 13.5px; line-height: 1.55; }
       footer p { margin: 0 0 6px; }
     </style>
@@ -692,6 +707,23 @@
             <li><b>SoHo:</b> Not scheduled · Same flagships as Fifth · Smaller boutiques only</li>
           </ul>
         </details>
+      </section>
+
+      <section class="transit-cost" aria-label="Subway and PATH cost estimate">
+        <h2>Subway &amp; PATH cost</h2>
+        <p class="tc-sub">Estimate for the whole trip · All 6 pay full fare · Fares checked Dec 2026</p>
+        <div class="tc-card">
+          <div class="tc-totals">
+            <div class="tc-total"><span class="tc-amt">~$37.50</span><span class="tc-label">per person</span></div>
+            <div class="tc-total"><span class="tc-amt">~$225</span><span class="tc-label">for all 6</span></div>
+          </div>
+          <ul class="tc-rows">
+            <li><b>Fares:</b> Subway $3.00/ride · PATH $3.25/ride — separate systems, no free transfer between them</li>
+            <li><b>Per person:</b> 6× PATH ($19.50) + 6× subway ($18.00) = $37.50</li>
+            <li><b>Sat:</b> 2 PATH · <b>Sun:</b> 2 PATH + ~3 subway · <b>Mon:</b> 2 PATH + ~3 subway · <b>Tue:</b> $0, driving home</li>
+          </ul>
+          <p class="tc-note"><b>Range:</b> Walk a leg or two (WTC → Chinatown, through Central Park to the Met) and it's closer to <b>$30 pp / $180 total</b>; extra hops push toward <b>$40 pp / $240</b>. <b>Tap to pay</b> with phone or contactless card on both — use the same card each time for the OMNY $35 weekly cap (you won't hit it on this trip).</p>
+        </div>
       </section>
 
       <footer>
